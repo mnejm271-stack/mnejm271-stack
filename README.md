@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Mohamed Saleh Aly</h1>
+<h3 align="center">Computer Science & IT Student 🎓 | Python Developer 🐍</h3>
 
-<!--
-**mnejm271-stack/mnejm271-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Passionate about software development, problem-solving, and building real-world projects. Always learning and exploring open-source! 🚀
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- 🐍 **Languages:** Python
+- 🔧 **Version Control:** Git & GitHub
+- 💻 **IDE / Editors:** VS Code
+
+---
+
+### 🎯 Current Focus
+- Mastering **Python** fundamentals & Object-Oriented Programming (OOP)
+- Building practical automation scripts and real-world projects
+- Contributing to open-source communities
+
+---
+
+### 📫 Connect with me
+- 💼 **LinkedIn:** [Mohamed Saleh Aly](https://www.linkedin.com/in/mohamed-saleh-33a5123a0/)
+- 📧 **Email:** mnejm271@gmail.com
