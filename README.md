@@ -29,5 +29,5 @@
 ---
 
 ### 📫 Connect with me
-- 💼 **LinkedIn:** [Mohamed Saleh Aly](https://www.linkedin.com/in/mohamed-saleh-33a5123a0/)
+- 💼 **LinkedIn:** [Mohamed Saleh Aly](https://www.linkedin.com/in/mohamed-saleh-Dev/)
 - 📧 **Email:** mnejm271@gmail.com
